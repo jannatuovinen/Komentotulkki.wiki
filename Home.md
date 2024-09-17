@@ -20,3 +20,5 @@ del | Remove-Item |rm | Poistaa tiedoston, esim. `del requirements.txt`
 
 > :bulb: PowerShell mahdollistaa myös CMD-komentojen ja ohjelmien suorittamisen `&`-merkin avulla, esim, `&Excel` tai `&Excel.exe` käynnistää Excel-sovelluksen.
 
+PowerShell materiaali
+https://github.com/MikaVainio/Powershell/wiki
